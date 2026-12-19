@@ -25,6 +25,6 @@ WebElement searchbox=wait.until(ExpectedConditions.visibilityOfElementLocated(By
 searchbox.sendKeys("orange hrm");
 searchbox.sendKeys(Keys.ENTER);
         driver.quit();
-        
+        driver.close();
 }
 }
